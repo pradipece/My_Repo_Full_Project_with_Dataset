@@ -118,3 +118,6 @@ if (file != None):
                 path = st.multiselect('Choose your Path', options=list(result.columns))
                 fig = px.sunburst(data_frame=result, path=path, values='newcol')
                 st.plotly_chart(fig)
+
+
+#Link: https://consoleflare.com/blog/interactive-data-analytics-app-with-streamli/
